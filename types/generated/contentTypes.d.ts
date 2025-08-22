@@ -566,6 +566,7 @@ export interface ApiLibraryLibrary extends Struct.CollectionTypeSchema {
     publishedAt: Schema.Attribute.DateTime;
     resourceType: Schema.Attribute.String;
     slug: Schema.Attribute.String;
+    thumbnail: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
     title: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
