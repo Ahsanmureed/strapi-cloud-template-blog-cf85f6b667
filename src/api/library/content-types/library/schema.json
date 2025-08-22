@@ -32,6 +32,9 @@
     },
     "resourceType": {
       "type": "string"
+    },
+    "slug": {
+      "type": "string"
     }
   }
 }
